@@ -1,0 +1,665 @@
+dil	yer	arapça	eski	yeni	neden
+tr	1:7:2	ٱلَّذِینَ	onlar ki	kimselerin	karşılık kaymış ya da zamir yanlış
+tr	1:7:3	أَنۡعَمۡتَ	nimet verdin	nimet verdiğin	karşılık kaymış ya da zamir yanlış
+tr	1:7:4	عَلَیۡهِمۡ	kimselerin	kendilerine	karşılık kaymış ya da zamir yanlış
+tr	2:3:3	بِٱلۡغَیۡبِ	gaybde(gizlide)	gaybde (gizlide)	yazım
+tr	2:21:5	ٱلَّذِی	o ki;	o ki	yazım
+tr	2:21:7	وَٱلَّذِینَ	ve o ki;	ve o ki	yazım
+tr	2:25:25	وَأُتُوا۟	verilmiştir	ve kendilerine verilmiştir	kişi, sayı ya da zamir yanlış
+tr	2:25:26	بِهِۦ	onlara	o (rızık)	kişi, sayı ya da zamir yanlış
+tr	2:40:4	نِعۡمَتِیَ	nimetleri	nimetimi	kişi, sayı ya da zamir yanlış
+tr	2:40:5	ٱلَّتِیۤ	o ki;	o ki	yazım
+tr	2:50:2	فَرَقۡنَا	yarmıştık;	yarmıştık	yazım
+tr	2:87:23	أَنفُسُكُمُ	canınızın;	canınızın	yazım
+tr	2:94:9	خَالِصَةࣰ	gerçekten	yalnızca	anlam yanlış
+tr	2:104:6	رَ ٰ⁠عِنَا	Ra'ina (bizi gözet yahut: kaba söz)	Ra'ina (bizi gözet yahut kaba söz)	yazım
+tr	2:122:4	نِعۡمَتِیَ	nimeti	nimetimi	kişi, sayı ya da zamir yanlış
+tr	2:124:2	ٱبۡتَلَىٰۤ	imtihan ettiği;	imtihan ettiği	yazım
+tr	2:125:16	أَن	şöyle:	şöyle	yazım
+tr	2:135:12	وَمَا	(O) değil(di)	(o) değil(di)	büyük harf yanlış
+tr	2:135:13	كَانَ	O (değil)di	o (değil)di	büyük harf yanlış
+tr	2:140:2	تَقُولُونَ	söylüyor(mu)sunuz	söylüyor musunuz?	yazım
+tr	2:161:3	كَفَرُوا۟	inkar edip te	inkar edip de	yazım
+tr	2:162:6	ٱلۡعَذَابُ	azab;	azab	yazım
+tr	2:169:2	یَأۡمُرُكُم	O size emreder	o size emreder	büyük harf yanlış
+tr	2:171:7	بِمَا	şeylere(hayvanlara)	şeylere (hayvanlara)	yazım
+tr	2:172:13	إِیَّاهُ	yalnızca ona	yalnızca O'na	karşılık kaymış ya da zamir yanlış
+tr	2:172:14	تَعۡبُدُونَ	(ona) tapıyor	(O'na) tapıyor	karşılık kaymış ya da zamir yanlış
+tr	2:173:10	بِهِۦ	adına	onun üzerine	karşılık kaymış ya da zamir yanlış
+tr	2:173:11	لِغَیۡرِ	başkası	başkası adına	karşılık kaymış ya da zamir yanlış
+tr	2:181:3	بَعۡدَ	sonra bir şey	sonra	karşılık kaymış ya da zamir yanlış
+tr	2:181:4	مَا	sonra bir şey	(işit)tik(ten)	karşılık kaymış ya da zamir yanlış
+tr	2:181:5	سَمِعَهُۥ	işittikten	işit(tik)ten (sonra)	karşılık kaymış ya da zamir yanlış
+tr	2:194:7	فَمَنِ	kim;	kim	yazım
+tr	2:217:26	أَكۡبَرُ	daha büyük(bir günah)tır	daha büyük (bir günah)tır	yazım
+tr	2:223:15	وَبَشِّرِ	ve müjdele;	ve müjdele	yazım
+tr	2:230:13	طَلَّقَهَا	O (vardığı adam) da boşarsa	o (vardığı adam) da boşarsa	büyük harf yanlış
+tr	2:235:21	سِرًّا	gizli(buluşma)ya	gizli (buluşma)ya	yazım
+tr	2:240:4	وَیَذَرُونَ	ve geriye bırakan(erkek)ler	ve geriye bırakan (erkek)ler	yazım
+tr	2:245:10	أَضۡعَافࣰا	fazlasıyla	kat kat	karşılıklar yer değiştirmiş ya da kaymış
+tr	2:245:11	كَثِیرَةࣰۚ	kat kat	fazlasıyla	karşılıklar yer değiştirmiş ya da kaymış
+tr	2:249:19	مِنِّیۤ	bendendir;	bendendir	yazım
+tr	2:259:53	نُنشِزُهَا	onları birbiri üstüne koyuyor	onları birbiri üstüne koyuyoruz	kişi, sayı ya da zamir yanlış
+tr	2:266:26	فِیهِ	onlara	içinde	kişi, sayı ya da zamir yanlış
+tr	2:266:27	نَارࣱ	ateşli	ateş (bulunan)	kişi, sayı ya da zamir yanlış
+tr	2:273:25	مِنۡ	(hayır)dan(;)	(hayır)dan	yazım
+tr	2:273:26	خَیۡرࣲ	hayır(dan);	hayır(dan)	yazım
+tr	3:5:5	عَلَیۡهِ	ona	O'na	karşılık kaymış ya da zamir yanlış
+tr	3:7:6	مِنۡهُ	Onun	onun	büyük harf yanlış
+tr	3:7:37	بِهِۦ	Ona	ona	büyük harf yanlış
+tr	3:19:18	بَیۡنَهُمۡۗ	aralarındaki;	aralarındaki	yazım
+tr	3:26:20	ٱلۡخَیۡرُۖ	hayır (mal iyilik)'	hayır (mal iyilik)	yazım
+tr	3:39:3	وَهُوَ	ve O (Zekeriyya)	ve o (Zekeriyya)	büyük harf yanlış
+tr	3:47:22	كُن	ol'	ol	yazım
+tr	3:52:15	ٱللَّهِ	Allah(yolun)un	Allah (yolun)un	yazım
+tr	3:60:1	ٱلۡحَقُّ	(Bu) gerçektir'	(Bu) gerçektir	yazım
+tr	3:61:15	وَنِسَاۤءَنَا	ve kadınlarımızı;	ve kadınlarımızı	yazım
+tr	3:79:24	تُعَلِّمُونَ	okuyor	öğretiyor	karşılıklar yer değiştirmiş ya da kaymış
+tr	3:79:28	تَدۡرُسُونَ	öğretiyor	okuyor	karşılıklar yer değiştirmiş ya da kaymış
+tr	3:81:15	لِّمَا	bulunan(Kitap)ı	bulunan (Kitap)ı	yazım
+tr	3:95:8	وَمَا	(O) değil	(o) değil	büyük harf yanlış
+tr	3:96:8	مُبَارَكࣰا	uğur bereketlidir'	uğur bereketlidir	yazım
+tr	3:103:21	عَلَىٰ	(kenarı)nda(;)	(kenarı)nda	yazım
+tr	3:103:22	شَفَا	kenarı(nda);	kenarı(nda)	yazım
+tr	3:126:12	إِلَّا	ancak( vardır)	ancak (vardır)	yazım
+tr	3:148:6	ثَوَابِ	karşılığının;	karşılığının	yazım
+tr	3:152:9	إِذَا	nezaman ki	ne zaman ki	yazım
+tr	3:152:19	مَّا	şey(galibiyet)i	şey (galibiyet)i	yazım
+tr	3:159:12	لَٱنفَضُّوا۟	dağılır giderlerdi'	dağılır giderlerdi	yazım
+tr	3:167:21	أَقۡرَبُ	yakın idiler	daha yakın idiler	kişi, sayı ya da zamir yanlış
+tr	3:167:22	مِنۡهُمۡ	ondan	olduklarından	kişi, sayı ya da zamir yanlış
+tr	3:167:23	لِلۡإِیمَـٰنِۚ	imandan (çok)	imana	kişi, sayı ya da zamir yanlış
+tr	3:183:9	لِرَسُولٍ	hiçbir elçiye;	hiçbir elçiye	yazım
+tr	3:194:8	تُخۡزِنَا	bizi rezil perişan et(me)'	bizi rezil perişan et(me)	yazım
+tr	3:200:6	وَرَابِطُوا۟	ve savaşa hazırlıklı uyanık bulunun'	ve savaşa hazırlıklı uyanık bulunun	yazım
+tr	4:1:23	وَٱلۡأَرۡحَامَۚ	ve akrabalık(bağlarını kırmak)tan	ve akrabalık (bağlarını kırmak)tan	yazım
+tr	4:12:58	أَخٌ	bir erkek	bir erkek (kardeşi)	anlam yanlış
+tr	4:15:4	مِن	(kadınlarınız)dan(;)	(kadınlarınız)dan	yazım
+tr	4:15:5	نِّسَاۤىِٕكُمۡ	kadınlarınız(dan);	kadınlarınız(dan)	yazım
+tr	4:19:26	فَعَسَىٰۤ	bilinki	bilin ki	yazım
+tr	4:21:4	أَفۡضَىٰ	geçmiş(içli dışlı olmuş)ken	geçmiş (içli dışlı olmuş)ken	yazım
+tr	4:24:8	كِتَـٰبَ	yazdığı(yasaklar)dır	yazdığı (yasaklar)dır	yazım
+tr	4:29:15	مِّنكُمۡۚ	kendi	aranızda	karşılık kaymış ya da zamir yanlış
+tr	4:46:6	عَن	(yerleri)nden(;)	(yerleri)nden	yazım
+tr	4:46:7	مَّوَاضِعِهِۦ	yerleri(nden);	yerleri(nden)	yazım
+tr	4:46:17	وَطَعۡنࣰا	ve taşlayarak	ve dil uzatarak	anlam yanlış
+tr	4:46:18	فِی	(dini)	(din)e	anlam yanlış
+tr	4:46:19	ٱلدِّینِۚ	dini	din(e)	anlam yanlış
+tr	4:49:7	بَلِ	Hayır ancak'	Hayır ancak	yazım
+tr	4:66:5	أَنِ	şöyle:	şöyle	yazım
+tr	4:71:5	حِذۡرَكُمۡ	korunma(tedbirleri)nizi	korunma (tedbirleri)nizi	yazım
+tr	4:79:11	فَمِن	kendi(günahın yüzü)-ndendir	(kendi nefsin)dendir	anlam yanlış
+tr	4:79:12	نَّفۡسِكَۚ	kendi(günahın yüzü)	kendi nefsin(dendir)	anlam yanlış
+tr	4:82:12	ٱخۡتِلَـٰفࣰا	birbirini tutmaz;	birbirini tutmaz	yazım
+tr	4:83:21	مِنۡهُمۡۗ	onun ne olduğunu	içlerinden	kişi, sayı ya da zamir yanlış
+tr	4:88:20	تَجِدَ	bulamazsınız	bulamazsın	kişi, sayı ya da zamir yanlış
+tr	4:94:9	فَتَبَیَّنُوا۟	iyi anlayın dinleyin'	iyi anlayın dinleyin	yazım
+tr	4:102:26	حِذۡرَهُمۡ	korunma(tedbir)lerini	korunma (tedbir)lerini	yazım
+tr	4:109:1	هَـٰۤأَنتُمۡ	haydi siz	işte siz	karşılıklar yer değiştirmiş ya da kaymış
+tr	4:109:2	هَـٰۤؤُلَاۤءِ	savundunuz	böylesiniz	karşılıklar yer değiştirmiş ya da kaymış
+tr	4:113:4	عَلَیۡكَ	sana;	sana	yazım
+tr	4:127:9	یُتۡلَىٰ	okunan(ayet)ler	okunan (ayet)ler	yazım
+tr	4:150:5	وَرُسُلِهِۦ	ve elçilerini;	ve elçilerini	yazım
+tr	4:159:12	یَكُونُ	O olacaktır	o olacaktır	büyük harf yanlış
+tr	4:170:10	خَیۡرࣰا	yararınıza olarak	hayırlı olarak	kişi, sayı ya da zamir yanlış
+tr	4:170:11	لَّكُمۡۚ	kendi	sizin için	kişi, sayı ya da zamir yanlış
+tr	4:171:33	خَیۡرࣰا	yararınıza olarak	hayırlı olarak	kişi, sayı ya da zamir yanlış
+tr	4:171:34	لَّكُمۡۚ	kendi	sizin için	kişi, sayı ya da zamir yanlış
+tr	5:3:11	بِهِۦ	O'na	onun üzerine	karşılık kaymış ya da zamir yanlış
+tr	5:6:35	لَـٰمَسۡتُمُ	dokunmuşsa	dokunmuşsanız	kişi, sayı ya da zamir yanlış
+tr	5:7:7	وَاثَقَكُم	verdiniz	sizi bağladığı	karşılık kaymış ya da zamir yanlış
+tr	5:7:8	بِهِۦۤ	O'na	onunla	karşılık kaymış ya da zamir yanlış
+tr	5:33:4	یُحَارِبُونَ	savaşanların;	savaşanların	yazım
+tr	5:60:16	مِنۡهُمُ	kimlerden	onlardan	karşılık kaymış ya da zamir yanlış
+tr	5:82:8	وَٱلَّذِینَ	kimseleri	ve kimseleri	anlam yanlış
+tr	5:82:9	أَشۡرَكُوا۟ۖ	ve inkar eden(leri)	ortak koşan(ları)	anlam yanlış
+tr	5:96:4	ٱلۡبَحۡرِ	deniz;	deniz	yazım
+tr	5:117:8	أَنِ	şöyle:	şöyle	yazım
+tr	6:8:4	عَلَیۡهِ	O'na	ona	büyük harf yanlış
+tr	6:24:10	یَفۡتَرُونَ	uydurduruyor(lar)	uyduruyor(lar)	yazım
+tr	6:28:14	عَنۡهُ	kendinden	ondan	karşılık kaymış ya da zamir yanlış
+tr	6:46:6	سَمۡعَكُمۡ	işitme(duyu)nuzu	işitme (duyu)nuzu	yazım
+tr	6:53:15	بِٱلشَّـٰكِرِینَ	şükredenleri;	şükredenleri	yazım
+tr	6:61:7	حَفَظَةً	koruyucu(melek)ler	koruyucu (melek)ler	yazım
+tr	6:62:5	مَوۡلَىٰهُمُ	Tanrıları	Mevlaları	anlam yanlış
+tr	6:63:9	تَضَرُّعࣰا	gizli olarak	yalvararak	anlam yanlış
+tr	6:63:10	وَخُفۡیَةࣰ	ve açık olarak	ve gizlice	anlam yanlış
+tr	6:66:4	وَهُوَ	ve O	ve o	büyük harf yanlış
+tr	6:70:24	شَفِیعࣱ	bir yardımcısı	bir şefaatçisi	anlam yanlış
+tr	6:78:11	أَفَلَتۡ	(O da) batınca	(o da) batınca	büyük harf yanlış
+tr	6:90:13	هُوَ	O	o	büyük harf yanlış
+tr	6:92:17	یُؤۡمِنُونَ	inanırlar;	inanırlar	yazım
+tr	6:96:12	ٱلۡعَلِیمِ	bilen(Allah)ın	bilen (Allah)ın	yazım
+tr	6:99:23	قِنۡوَانࣱ	sarkan	salkımlar	karşılıklar yer değiştirmiş ya da kaymış
+tr	6:99:24	دَانِیَةࣱ	salkımlar	sarkan	karşılıklar yer değiştirmiş ya da kaymış
+tr	6:114:15	أَنَّهُۥ	ki O gerçekten	ki o gerçekten	büyük harf yanlış
+tr	6:126:6	فَصَّلۡنَا	biz geniş geniş açıkladık.	biz geniş geniş açıkladık	yazım
+tr	6:128:32	إِنَّ	şüphesiz;	şüphesiz	yazım
+tr	6:143:15	ٱشۡتَمَلَتۡ	bulunan(yavru)ları mı	bulunan (yavru)ları mı	yazım
+tr	6:144:13	ٱشۡتَمَلَتۡ	bulunan(yavru)ları mı	bulunan (yavru)ları mı	yazım
+tr	6:145:29	بِهِۦۚ	onun	onun üzerine	karşılık kaymış ya da zamir yanlış
+tr	6:148:34	وَإِنۡ	ve eğer	ve	olumsuzluk yanlış
+tr	6:150:3	شُهَدَاۤءَكُمُ	tanrılarınızı	tanıklarınızı	anlam yanlış
+tr	6:152:32	وَصَّىٰكُم	size tavsiye etti.	size tavsiye etti	yazım
+tr	6:155:5	فَٱتَّبِعُوهُ	O'na uyun	ona uyun	büyük harf yanlış
+tr	6:159:4	دِینَهُمۡ	dinlerini;	dinlerini	yazım
+tr	6:161:13	وَمَا	(O) değil(di)	(o) değil(di)	büyük harf yanlış
+tr	6:161:14	كَانَ	O (değil)di	o (değil)di	büyük harf yanlış
+tr	7:2:9	مِّنۡهُ	onunla	ondan	karşılık kaymış ya da zamir yanlış
+tr	7:2:11	بِهِۦ	hususunda	onunla	karşılık kaymış ya da zamir yanlış
+tr	7:19:2	ٱسۡكُنۡ	durun	yerleş	anlam yanlış
+tr	7:27:17	یَرَىٰكُمۡ	sizi görürler	sizi görür	kişi, sayı ya da zamir yanlış
+tr	7:27:29	لَا	inanmayan(ların)	(inan)ma(yan)	karşılık kaymış ya da zamir yanlış
+tr	7:27:30	یُؤۡمِنُونَ	zaman	inan(ma)yan(ların)	karşılık kaymış ya da zamir yanlış
+tr	7:32:13	هِیَ	O	o	büyük harf yanlış
+tr	7:39:9	فَضۡلࣲ	üstünlüğünüz;	üstünlüğünüz	yazım
+tr	7:43:30	أَن	şöyle:	şöyle	yazım
+tr	7:64:1	فَكَذَّبُوهُ	O'nu yalanladılar	onu yalanladılar	büyük harf yanlış
+tr	7:64:4	مَعَهُۥ	O'nunla beraber	onunla beraber	büyük harf yanlış
+tr	7:65:2	عَادٍ	Ad(kavmin)e de	Ad (kavmin)e de	yazım
+tr	7:69:22	بَصۜۡطَةࣰۖ	üstünlük güç'	üstünlük güç	yazım
+tr	7:72:1	فَأَنجَیۡنَـٰهُ	O'nu kurtardık	onu kurtardık	büyük harf yanlış
+tr	7:72:3	مَعَهُۥ	O'nunla beraber	onunla beraber	büyük harf yanlış
+tr	7:74:12	مِن	(O'nun düzlükleri)nde	(onun düzlükleri)nde	büyük harf yanlış
+tr	7:74:13	سُهُولِهَا	O'nun düzlükleri(nde)	onun düzlükleri(nde)	büyük harf yanlış
+tr	7:78:4	فِی	(yurtları)nda(;)	(yurtları)nda	yazım
+tr	7:78:5	دَارِهِمۡ	yurtları(nda);	yurtları(nda)	yazım
+tr	7:86:12	بِهِۦ	onunla	O'na	karşılık kaymış ya da zamir yanlış
+tr	7:131:14	أَلَاۤ	iyi bilinki	iyi bilin ki	yazım
+tr	7:132:8	بِهَا	onunla;	onunla	yazım
+tr	7:143:30	وَخَرَّ	ve bayılarak	ve düştü	karşılıklar yer değiştirmiş ya da kaymış
+tr	7:143:32	صَعِقࣰاۚ	düştü	bayılarak	karşılıklar yer değiştirmiş ya da kaymış
+tr	7:145:2	لَهُۥ	O'nun (Musa) için	onun (Musa) için	büyük harf yanlış
+tr	7:157:33	بِهِۦ	O'na	ona	büyük harf yanlış
+tr	7:157:34	وَعَزَّرُوهُ	ve O'na saygı gösterenler	ve ona saygı gösterenler	büyük harf yanlış
+tr	7:157:35	وَنَصَرُوهُ	ve O'na yardım edenler	ve ona yardım edenler	büyük harf yanlış
+tr	7:157:40	مَعَهُۥۤ	O'nunla beraber	onunla beraber	büyük harf yanlış
+tr	7:158:29	وَٱتَّبِعُوهُ	O'na uyun ki	ona uyun ki	büyük harf yanlış
+tr	7:163:15	یَوۡمَ	günü;	günü	yazım
+tr	7:166:6	عَنۡهُ	kendilerine	ondan	karşılık kaymış ya da zamir yanlış
+tr	7:171:8	أَنَّهُۥ	onlar şüphesiz	onun şüphesiz	kişi, sayı ya da zamir yanlış
+tr	7:174:5	یَرۡجِعُونَ	döner(yola gelir)ler	döner (yola gelir)ler	yazım
+tr	7:175:7	فَٱنسَلَخَ	sıyrıldı çıktı'	sıyrıldı çıktı	yazım
+tr	7:187:11	لَا	(Onu açığa çıkara)maz	(onu açığa çıkara)maz	büyük harf yanlış
+tr	7:187:12	یُجَلِّیهَا	Onu açığa çıkara(maz)	onu açığa çıkara(maz)	büyük harf yanlış
+tr	7:187:16	ثَقُلَتۡ	O ağır gelmiştir	o ağır gelmiştir	büyük harf yanlış
+tr	7:187:20	لَا	(O size gel)mez	(o size gel)mez	büyük harf yanlış
+tr	7:187:21	تَأۡتِیكُمۡ	O size gel(mez)	o size gel(mez)	büyük harf yanlış
+tr	7:190:3	صَـٰلِحࣰا	iyi güzel (bir çocuk)'	iyi güzel (bir çocuk)	yazım
+tr	7:195:22	شُرَكَاۤءَكُمۡ	ortak(koştuk)larınızı	ortak (koştuk)larınızı	yazım
+tr	8:1:11	ذَاتَ	hali;	hali	yazım
+tr	8:6:5	مَا	sonra	(ortaya çık)tık(tan)	karşılık kaymış ya da zamir yanlış
+tr	8:6:6	تَبَیَّنَ	ortaya çıktıktan	ortaya çık(tık)tan (sonra)	karşılık kaymış ya da zamir yanlış
+tr	8:16:2	یُوَلِّهِمۡ	döner(kaçar)sa	döner (kaçar)sa	yazım
+tr	8:24:18	وَأَنَّهُۥۤ	ve siz	ve şüphesiz	kişi, sayı ya da zamir yanlış
+tr	8:28:5	فِتۡنَةࣱ	birer fitne(sınav)dır	birer fitne (sınav)dır	yazım
+tr	8:35:13	تَكۡفُرُونَ	inkar ediyor(lar)	inkar ediyor	kişi, sayı ya da zamir yanlış
+tr	8:40:7	نِعۡمَ	O ne güzel'	O ne güzel	yazım
+tr	8:45:2	ٱلَّذِینَ	kimseler;	kimseler	yazım
+tr	8:65:13	مِا۟ئَتَیۡنِۚ	iki yüz(kafir)i	iki yüz (kafir)i	yazım
+tr	8:66:15	مِا۟ئَتَیۡنِۚ	iki yüz(kafir)i	iki yüz (kafir)i	yazım
+tr	8:66:21	أَلۡفَیۡنِ	iki bin(kafir)i	iki bin (kafir)i	yazım
+tr	9:2:13	مُخۡزِی	rezil perişan edecektir'	rezil perişan edecektir	yazım
+tr	9:9:1	ٱشۡتَرَوۡا۟	sattılar;	sattılar	yazım
+tr	9:35:19	تَكۡنِزُونَ	yığıyor(lar)	yığıyor	kişi, sayı ya da zamir yanlış
+tr	9:36:18	حُرُمࣱۚ	haram(ay)lardır	haram (ay)lardır	yazım
+tr	9:42:21	یَعۡلَمُ	biliyor;	biliyor	yazım
+tr	9:49:8	أَلَا	iyi bilinki	iyi bilin ki	yazım
+tr	9:50:14	وَیَتَوَلَّوا۟	döner(gider)ler	döner (gider)ler	yazım
+tr	9:51:2	لَّن	bize	(bize ulaş)maz	kişi, sayı ya da zamir yanlış
+tr	9:51:3	یُصِیبَنَاۤ	ulaşmaz	bize ulaş(maz)	kişi, sayı ya da zamir yanlış
+tr	9:68:10	هِیَ	O	o	büyük harf yanlış
+tr	9:76:6	بِهِۦ	O'na	onda	karşılık kaymış ya da zamir yanlış
+tr	9:81:2	ٱلۡمُخَلَّفُونَ	muhalefet ederek;	geride kalanlar	karşılık kaymış ya da zamir yanlış
+tr	9:81:4	خِلَـٰفَ	geride kalanlar	muhalefet ederek	karşılık kaymış ya da zamir yanlış
+tr	9:83:22	مَرَّةࣲ	önce	defa	anlam yanlış
+tr	9:100:7	ٱتَّبَعُوهُم	ona tabi olan(lar)	onlara tabi olan(lar)	kişi, sayı ya da zamir yanlış
+tr	9:105:16	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	9:111:33	بِهِۦۚ	O'nunla	onunla	büyük harf yanlış
+tr	9:116:7	یُحۡیِۦ	yaşatandır;	yaşatandır	yazım
+tr	9:120:49	لَا	zayi etmez	(zayi et)mez	karşılık kaymış ya da zamir yanlış
+tr	9:120:50	یُضِیعُ	ecirlerini	zayi et(mez)	karşılık kaymış ya da zamir yanlış
+tr	9:120:51	أَجۡرَ	iyilik edenlerin	ecrini	karşılık kaymış ya da zamir yanlış
+tr	9:120:52	ٱلۡمُحۡسِنِینَ	harcamaları	iyilik edenlerin	karşılık kaymış ya da zamir yanlış
+tr	10:14:9	كَیۡفَ	neler	nasıl	anlam yanlış
+tr	10:22:13	بِهِم	bununla	içindekileri	kişi, sayı ya da zamir yanlış
+tr	10:22:17	بِهَا	onların bununla;	onunla	kişi, sayı ya da zamir yanlış
+tr	10:45:2	یَحۡشُرُهُمۡ	onları toplayacağımız	onları toplayacağı	kişi, sayı ya da zamir yanlış
+tr	10:49:19	یَسۡتَـٔۡخِرُونَ	öne alınırlar	geriye bırakılırlar	karşılıklar yer değiştirmiş ya da kaymış
+tr	10:49:22	یَسۡتَقۡدِمُونَ	geriye bırakılırlar	öne alınırlar	karşılıklar yer değiştirmiş ya da kaymış
+tr	10:52:13	تَكۡسِبُونَ	kazanıyor(lar)	kazanıyor	kişi, sayı ya da zamir yanlış
+tr	10:53:3	هُوَۖ	O	o	büyük harf yanlış
+tr	10:63:1	ٱلَّذِینَ	kimseler;	kimseler	yazım
+tr	10:78:2	أَجِئۡتَنَا	mi geldiniz?	bize mi geldin?	kişi, sayı ya da zamir yanlış
+tr	10:108:15	ضَلَّ	sapıtırsa;	sapıtırsa	yazım
+tr	11:5:6	مِنۡهُۚ	ondan	O'ndan	karşılık kaymış ya da zamir yanlış
+tr	11:42:6	كَٱلۡجِبَالِ	dağlar gibi;	dağlar gibi	yazım
+tr	11:85:8	ٱلنَّاسَ	insanların;	insanların	yazım
+tr	11:92:8	وَٱتَّخَذۡتُمُوهُ	onu bıraktınız	O'nu bıraktınız	karşılık kaymış ya da zamir yanlış
+tr	11:103:9	ذَ ٰ⁠لِكَ	işte O	işte o	büyük harf yanlış
+tr	11:103:14	وَذَ ٰ⁠لِكَ	ve O	ve o	büyük harf yanlış
+tr	11:107:8	مَا	kimseler	(Rabbinin dile)dikleri	karşılıklar yer değiştirmiş ya da kaymış
+tr	11:107:9	شَاۤءَ	diledikleri	(Rabbinin) dile(dikleri)	karşılıklar yer değiştirmiş ya da kaymış
+tr	11:107:10	رَبُّكَۚ	Rabbinin	Rabbinin (diledikleri)	karşılıklar yer değiştirmiş ya da kaymış
+tr	12:6:17	أَبَوَیۡكَ	ataları	ataların	kişi, sayı ya da zamir yanlış
+tr	12:12:5	وَیَلۡعَبۡ	ve oynasın;	ve oynasın	yazım
+tr	12:15:11	إِلَیۡهِ	O'na	ona	büyük harf yanlış
+tr	12:18:16	عَلَىٰ	kaşı	karşı	yazım
+tr	12:26:2	هِیَ	O	o	büyük harf yanlış
+tr	12:31:18	رَأَیۡنَهُۥۤ	O'nu görünce	onu görünce	büyük harf yanlış
+tr	12:42:9	رَبِّكَ	efendin(kralın)ın	efendin (kralın)ın	yazım
+tr	12:44:8	بِعَـٰلِمِینَ	bilen(kişi)ler	bilen (kişi)ler	yazım
+tr	12:54:14	أَمِینࣱ	güvenilir(bir kimse)sin	güvenilir (bir kimse)sin	yazım
+tr	12:68:11	مِّنَ	Allah-tan (gelecek)	(Allah'tan gelecek)	yazım
+tr	12:68:21	وَإِنَّهُۥ	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	12:76:19	دِینِ	dini(kanunu)na	dini (kanunu)na	yazım
+tr	12:83:15	إِنَّهُۥ	çünkü o	çünkü O	karşılık kaymış ya da zamir yanlış
+tr	12:84:11	فَهُوَ	O	o	büyük harf yanlış
+tr	12:99:1	فَلَمَّا	nihayet;	nihayet	yazım
+tr	12:100:12	رُءۡیَـٰیَ	rüyanın	rüyamın	kişi, sayı ya da zamir yanlış
+tr	12:104:6	إِنۡ	(O)	(o)	büyük harf yanlış
+tr	12:104:7	هُوَ	O	o	büyük harf yanlış
+tr	13:8:14	عِندَهُۥ	onun yanında	O'nun yanında	karşılık kaymış ya da zamir yanlış
+tr	13:16:8	قُلۡ	O halde de'	O halde de	yazım
+tr	13:18:8	لَهُۥ	ona	O'na	karşılık kaymış ya da zamir yanlış
+tr	13:23:8	وَأَزۡوَ ٰ⁠جِهِمۡ	ve eşlerinden;	ve eşlerinden	yazım
+tr	13:30:28	مَتَابِ	tevbem/dönüşüm	dönüşüm	yazım
+tr	13:37:9	مَا	sonra	(sana gel)en	karşılık kaymış ya da zamir yanlış
+tr	13:37:10	جَاۤءَكَ	sana gelen	sana gel(en)	karşılık kaymış ya da zamir yanlış
+tr	14:1:2	كِتَـٰبٌ	(Bu) Kitaptır'	(Bu) Kitaptır	yazım
+tr	14:18:5	أَعۡمَـٰلُهُمۡ	işleri;	işleri	yazım
+tr	15:7:7	مِنَ	(salihler)den	(doğru söyleyenler)den	anlam yanlış
+tr	15:7:8	ٱلصَّـٰدِقِینَ	salihler(den)	doğru söyleyenler(den)	anlam yanlış
+tr	15:9:4	ٱلذِّكۡرَ	O Zikri (Kitab)ı	o Zikri (Kitab)ı	büyük harf yanlış
+tr	15:9:6	لَهُۥ	O'nun	onun	büyük harf yanlış
+tr	15:23:3	نُحۡیِۦ	yaşatırız;	yaşatırız	yazım
+tr	15:52:2	دَخَلُوا۟	girmediler	girdiler	olumsuzluk yanlış
+tr	16:18:10	رَّحِیمࣱ	çok esirgeyendir;	çok esirgeyendir	yazım
+tr	16:32:12	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	16:38:12	عَلَیۡهِ	O'nun onlara	üzerine (aldığı)	kişi, sayı ya da zamir yanlış
+tr	16:56:12	تَفۡتَرُونَ	uyduruyorlar	uyduruyor	kişi, sayı ya da zamir yanlış
+tr	16:63:12	فَهُوَ	O	o	büyük harf yanlış
+tr	16:68:5	أَنِ	şöyle:	şöyle	yazım
+tr	16:69:2	كُلِی	ye;	ye	yazım
+tr	16:77:13	أَقۡرَبُۚ	daha yakın(kısa)dır	daha yakın (kısa)dır	yazım
+tr	16:80:22	أَثَـٰثࣰا	giyilecek döşenecek eşya'	giyilecek döşenecek eşya	yazım
+tr	16:93:17	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	16:110:17	لَغَفُورࣱ	elbette bağışlayandır;	elbette bağışlayandır	yazım
+tr	16:115:10	لِغَیۡرِ	başkasının	başkası adına	karşılık kaymış ya da zamir yanlış
+tr	16:115:12	بِهِۦۖ	adına	onun üzerine	karşılık kaymış ya da zamir yanlış
+tr	16:122:5	وَإِنَّهُۥ	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	16:123:4	أَنِ	şöyle:	şöyle	yazım
+tr	17:4:13	كَبِیرࣰا	kibirli	büyük	karşılık kaymış ya da zamir yanlış
+tr	17:5:9	أُو۟لِی	çok güçlü	sahibi	karşılıklar yer değiştirmiş ya da kaymış
+tr	17:5:10	بَأۡسࣲ	çok güçlü	güç	karşılıklar yer değiştirmiş ya da kaymış
+tr	17:5:11	شَدِیدࣲ	çok güçlü	çetin	karşılıklar yer değiştirmiş ya da kaymış
+tr	17:31:7	نَرۡزُقُهُمۡ	sizi de besliyoruz	onları besliyoruz	karşılıklar yer değiştirmiş ya da kaymış
+tr	17:31:8	وَإِیَّاكُمۡۚ	onları da	ve sizi de	karşılıklar yer değiştirmiş ya da kaymış
+tr	17:32:8	سَبِیلࣰا	bir yoldur;	bir yoldur	yazım
+tr	17:40:1	أَفَأَصۡفَىٰكُمۡ	size seçti (öyle) mi?'	size seçti (öyle) mi?	yazım
+tr	17:48:5	ٱلۡأَمۡثَالَ	bezetmelerle	benzetmelerle	yazım
+tr	17:59:15	فَظَلَمُوا۟	o zulmetmelerine sebeb oldu	fakat zulmettiler	kişi, sayı ya da zamir yanlış
+tr	17:59:16	بِهَاۚ	onlara	ona	kişi, sayı ya da zamir yanlış
+tr	17:81:4	وَزَهَقَ	ve gitti;	ve gitti	yazım
+tr	17:111:10	لَّهُۥ	onun	O'nun	karşılık kaymış ya da zamir yanlış
+tr	17:111:16	لَّهُۥ	onun	O'nun	karşılık kaymış ya da zamir yanlış
+tr	18:19:20	لَبِثۡتُمۡ	kaldığınızı;	kaldığınızı	yazım
+tr	18:21:10	ٱلسَّاعَةَ	saatin(geleceğinde)	saatin (geleceğinde)	yazım
+tr	18:40:14	صَعِیدࣰا	bağın	bir toprak	karşılıklar yer değiştirmiş ya da kaymış
+tr	18:40:15	زَلَقًا	kupkuru bir toprak	kupkuru	karşılıklar yer değiştirmiş ya da kaymış
+tr	18:52:2	یَقُولُ	(Allah kafirlere) der ki'	(Allah kafirlere) der ki	yazım
+tr	18:59:6	وَجَعَلۡنَا	ve belirledik;	ve belirledik	yazım
+tr	19:2:1	ذِكۡرُ	bu anmasıdır'	bu anmasıdır	yazım
+tr	19:9:3	قَالَ	dedi;	dedi	yazım
+tr	19:9:5	هُوَ	O	o	büyük harf yanlış
+tr	19:14:5	جَبَّارًا	baş kaldıran	bir zorba	karşılıklar yer değiştirmiş ya da kaymış
+tr	19:14:6	عَصِیࣰّا	bir zorba	baş kaldıran	karşılıklar yer değiştirmiş ya da kaymış
+tr	19:21:5	هُوَ	O	o	büyük harf yanlış
+tr	19:27:10	فَرِیࣰّا	tuhaf korkunç'	tuhaf korkunç	yazım
+tr	19:29:2	إِلَیۡهِۖ	onlara	ona	karşılık kaymış ya da zamir yanlış
+tr	19:32:6	شَقِیࣰّا	baş kaldıran	bedbaht	anlam yanlış
+tr	19:46:11	وَٱهۡجُرۡنِی	benden ayrıl git'	benden ayrıl git	yazım
+tr	19:75:10	حَتَّىٰۤ	nihayet;	nihayet	yazım
+tr	19:97:2	یَسَّرۡنَـٰهُ	O'nu kolaylaştırdık	onu kolaylaştırdık	kişi, sayı ya da zamir yanlış
+tr	20:1:1	طه	Ta Ha.'	Ta Ha	yazım
+tr	20:18:2	هِیَ	O	o	büyük harf yanlış
+tr	20:40:31	جِئۡتَ	bize geldin	geldin	kişi, sayı ya da zamir yanlış
+tr	20:57:2	أَجِئۡتَنَا	mi geldin?	bize mi geldin?	kişi, sayı ya da zamir yanlış
+tr	20:58:6	وَبَیۡنَكَ	sizin aranızda	ve senin aranda	kişi, sayı ya da zamir yanlış
+tr	20:71:8	إِنَّهُۥ	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	20:81:17	هَوَىٰ	düşmüş(mahvolmuş)tur	düşmüş (mahvolmuş)tur	yazım
+tr	20:106:3	صَفۡصَفࣰا	boş dümdüz'	boş dümdüz	yazım
+tr	20:128:3	لَهُمۡ	onları;	onları	yazım
+tr	20:132:12	لِلتَّقۡوَىٰ	takva(sahipleri)nindir	takva (sahipleri)nindir	yazım
+tr	21:26:7	عِبَادࣱ	bilakis	kullardır	karşılıklar yer değiştirmiş ya da kaymış
+tr	21:36:14	بِذِكۡرِ	Zikri(uyarısı)nı	Zikri (uyarısı)nı	yazım
+tr	21:54:1	قَالَ	dedi;	dedi	yazım
+tr	22:5:36	نُخۡرِجُكُمۡ	sizi çıkarırız;	sizi çıkarırız	yazım
+tr	22:15:12	بِسَبَبٍ	bir sebep(ip)le	bir sebep (ip)le	yazım
+tr	22:24:9	ٱلۡحَمِیدِ	çok övülen(Allah)ın	çok övülen (Allah)ın	yazım
+tr	22:26:5	ٱلۡبَیۡتِ	Beyt(Ka'be'n)in	Beyt'in (Ka'be'nin)	yazım
+tr	22:26:15	وَٱلرُّكَّعِ	ve rüku' edenler için	ve rüku edenler için	yazım
+tr	22:36:24	سَخَّرۡنَـٰهَا	onları boyun eğdirdi	onları boyun eğdirdik	kişi, sayı ya da zamir yanlış
+tr	22:47:7	وَإِنَّ	ve şüphesiz;	ve şüphesiz	yazım
+tr	22:52:26	عَلِیمٌ	alim(bilen)dir	alim (bilen)dir	yazım
+tr	22:58:16	لَهُوَ	elbette o	elbette O	karşılık kaymış ya da zamir yanlış
+tr	22:73:18	لَهُۥۖ	onların hepsi	bunun için	kişi, sayı ya da zamir yanlış
+tr	22:77:4	ٱرۡكَعُوا۟	rüku' edin	rüku edin	yazım
+tr	22:78:24	هَـٰذَا	bu(Kur'a)nda	bu (Kur'an)da	yazım
+tr	23:25:2	هُوَ	O	o	büyük harf yanlış
+tr	23:28:2	ٱسۡتَوَیۡتَ	yerleştiğiniz	yerleştiğin	kişi, sayı ya da zamir yanlış
+tr	23:35:1	أَیَعِدُكُمۡ	O size vadediyor mu?	o size vadediyor mu?	büyük harf yanlış
+tr	23:38:2	هُوَ	O	o	büyük harf yanlış
+tr	23:38:12	بِمُؤۡمِنِینَ	inanıcı(insan)lar	inanıcı (insan)lar	yazım
+tr	23:77:11	فِیهِ	O'nun içinde	onun içinde	büyük harf yanlış
+tr	23:80:5	وَلَهُ	ve O'nun(eseri)dir	ve O'nun (eseri)dir	yazım
+tr	23:100:16	یُبۡعَثُونَ	diriltilecekleri;	diriltilecekleri	yazım
+tr	23:114:8	كُنتُمۡ	bilseydiniz	(bil)seydiniz	kişi, sayı ya da zamir yanlış
+tr	23:114:9	تَعۡلَمُونَ	bizim mi sandınız?	bil(seydiniz)	kişi, sayı ya da zamir yanlış
+tr	23:115:1	أَفَحَسِبۡتُمۡ	bizim	sandınız mı?	kişi, sayı ya da zamir yanlış
+tr	24:31:60	عَلَىٰ	(mahrem yerleri)ni(;)	(mahrem yerleri)ni	yazım
+tr	24:31:61	عَوۡرَ ٰ⁠تِ	mahrem yerleri(ni;)	mahrem yerleri(ni)	yazım
+tr	24:41:6	لَهُۥ	onu	O'nu	karşılık kaymış ya da zamir yanlış
+tr	24:61:61	فَسَلِّمُوا۟	selam verin;	selam verin	yazım
+tr	24:64:1	أَلَاۤ	iyi bilinki	iyi bilin ki	yazım
+tr	25:6:9	إِنَّهُۥ	şüphesiz o	şüphesiz O	karşılık kaymış ya da zamir yanlış
+tr	25:49:8	أَنۡعَـٰمࣰا	hayvanlardan;	hayvanlardan	yazım
+tr	25:57:4	عَلَیۡهِ	sizden	buna karşılık	karşılık kaymış ya da zamir yanlış
+tr	25:57:8	مَن	(iste)me(niz)	(dile)yen	kişi, sayı ya da zamir yanlış
+tr	25:57:9	شَاۤءَ	iste(me)niz	dile(yen)	kişi, sayı ya da zamir yanlış
+tr	26:17:1	أَنۡ	şöyle:	şöyle	yazım
+tr	26:49:8	إِنَّهُۥ	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	26:56:1	وَإِنَّا	ve mutlaka biz;	ve mutlaka biz	yazım
+tr	26:63:4	أَنِ	şöyle:	şöyle	yazım
+tr	26:73:4	یَضُرُّونَ	zarar verebiliyorlar( mı)?	zarar verebiliyorlar (mı?)	yazım
+tr	26:82:3	أَن	(afft)me(sini)	(affet)me(sini)	yazım
+tr	26:82:4	یَغۡفِرَ	afft(me)sini	affet(me)sini	yazım
+tr	26:182:1	وَزِنُوا۟	tartın;	tartın	yazım
+tr	26:203:2	هَلۡ	biz miyiz?	miyiz?	kişi, sayı ya da zamir yanlış
+tr	26:210:3	بِهِ	O'nu (Kur'an'ı)	onu (Kur'an'ı)	büyük harf yanlış
+tr	27:25:12	تُخۡفُونَ	gizledikleri	gizledikleriniz	kişi, sayı ya da zamir yanlış
+tr	27:25:14	تُعۡلِنُونَ	açığa vurdukları	açığa vurduklarınız	kişi, sayı ya da zamir yanlış
+tr	27:30:5	بِسۡمِ	adıyla(başlamakta)dır	adıyla (başlamakta)dır	yazım
+tr	27:37:3	فَلَنَأۡتِیَنَّهُم	onlara gelirim	onlara geliriz	kişi, sayı ya da zamir yanlış
+tr	27:37:7	لَهُم	kendilerinin;	kendilerinin	yazım
+tr	27:37:9	وَلَنُخۡرِجَنَّهُم	ve onları sürüp çıkarırım	ve onları sürüp çıkarırız	kişi, sayı ya da zamir yanlış
+tr	27:37:12	وَهُمۡ	ve onları	ve onlar	kişi, sayı ya da zamir yanlış
+tr	27:56:15	یَتَطَهَّرُونَ	temiz kalmak isteyen()	temiz kalmak isteyen	yazım
+tr	27:77:1	وَإِنَّهُۥ	ve elbette O	ve elbette o	büyük harf yanlış
+tr	27:84:13	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	27:92:2	أَتۡلُوَا۟	okumam;	okumam	yazım
+tr	28:8:4	لِیَكُونَ	olsunası için	olması için	yazım
+tr	28:27:16	عَشۡرࣰا	on(yıl)a	on (yıl)a	yazım
+tr	28:33:3	إِنِّی	şüphesiz en	şüphesiz ben	kişi, sayı ya da zamir yanlış
+tr	28:39:2	هُوَ	O (Fir'avn)	o (Fir'avn)	büyük harf yanlış
+tr	28:42:2	فِی	(bu dünya)da;	(bu dünya)da	yazım
+tr	28:42:3	هَـٰذِهِ	bu (dünyada;)	bu (dünyada)	yazım
+tr	28:42:4	ٱلدُّنۡیَا	(bu) dünya(da;)	(bu) dünya(da)	yazım
+tr	28:52:7	بِهِۦ	bu(Kur'a)n'a	bu (Kur'an)a	yazım
+tr	28:85:15	وَمَنۡ	ve kim;	ve kim	yazım
+tr	28:85:16	هُوَ	O	o	büyük harf yanlış
+tr	28:88:15	وَجۡهَهُۥۚ	O'nun yüzü(zatı)ndan	O'nun yüzü (zatı)ndan	yazım
+tr	29:16:13	تَعۡلَمُونَ	biliyor(lar)	biliyor	kişi, sayı ya da zamir yanlış
+tr	29:29:17	ٱئۡتِنَا	haydi getir	bize getir	kişi, sayı ya da zamir yanlış
+tr	29:45:12	عَنِ	(iğrenç şeyler)den(;)	(iğrenç şeyler)den	yazım
+tr	29:45:13	ٱلۡفَحۡشَاۤءِ	iğrenç şeyler(den);	iğrenç şeyler(den)	yazım
+tr	29:45:17	أَكۡبَرُۗ	en büyük(ibadet)tir	en büyük (ibadet)tir	yazım
+tr	29:61:13	یُؤۡفَكُونَ	döndürülüyorsunuz	döndürülüyorlar	kişi, sayı ya da zamir yanlış
+tr	30:29:6	بِغَیۡرِ	olmaksızın;	olmaksızın	yazım
+tr	30:35:9	بِهِۦ	onunla	O'na	karşılık kaymış ya da zamir yanlış
+tr	30:56:19	لَا	(bil)mi(yorlar)	(bil)mi(yor)	kişi, sayı ya da zamir yanlış
+tr	30:56:20	تَعۡلَمُونَ	bil(mi)yorlar	bil(mi)yor	kişi, sayı ya da zamir yanlış
+tr	31:13:5	وَهُوَ	O	o	büyük harf yanlış
+tr	31:15:29	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	31:16:2	إِنَّهَاۤ	onlar	şüphesiz o	kişi, sayı ya da zamir yanlış
+tr	32:14:13	كُنتُمۡ	oluklarınızdan	olduklarınızdan	yazım
+tr	32:14:14	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	32:18:7	لَّا	elbette	(bir ol)maz(lar)	anlam yanlış
+tr	32:18:8	یَسۡتَوُۥنَ	bir olmazlar	bir ol(maz)lar	anlam yanlış
+tr	33:37:15	فِی	(içi)nde	(için)de	kişi, sayı ya da zamir yanlış
+tr	33:37:16	نَفۡسِكَ	içi(nde)	için(de)	kişi, sayı ya da zamir yanlış
+tr	33:38:8	فَرَضَ	takdir ettiği;	takdir ettiği	yazım
+tr	33:51:1	۞ تُرۡجِی	geri bırakır	geri bırakırsın	kişi, sayı ya da zamir yanlış
+tr	33:51:3	تَشَاۤءُ	dilediği	dilediğin	kişi, sayı ya da zamir yanlış
+tr	33:51:10	ٱبۡتَغَیۡتَ	arzu ettiği(ne dönmekte)	arzu ettiğin(e dönmekte)	kişi, sayı ya da zamir yanlış
+tr	34:11:1	أَنِ	şöyle:	şöyle	yazım
+tr	34:23:8	لَهُۥۚ	O'nun	kendisine	karşılık kaymış ya da zamir yanlış
+tr	34:24:9	وَإِنَّاۤ	o halde biz	ve şüphesiz biz	kişi, sayı ya da zamir yanlış
+tr	34:46:5	أَن	(şu ki;)	(şu ki)	yazım
+tr	34:46:16	إِنۡ	(O)	(o)	büyük harf yanlış
+tr	34:46:17	هُوَ	O	o	büyük harf yanlış
+tr	34:47:11	عَلَى	aittir;	aittir	yazım
+tr	35:17:1	وَمَا	ve değildir'	ve değildir	yazım
+tr	35:31:6	هُوَ	O	o	büyük harf yanlış
+tr	35:32:19	هُوَ	O	o	büyük harf yanlış
+tr	35:39:20	یَزِیدُ	artırmaz;	artırmaz	yazım
+tr	35:41:14	مِّنۢ	(o)ndan (sonra)	(O)'ndan (sonra)	karşılık kaymış ya da zamir yanlış
+tr	35:41:15	بَعۡدِهِۦۤۚ	o(ndan) sonra	O'(ndan) sonra	karşılık kaymış ya da zamir yanlış
+tr	36:19:4	أَىِٕن	(size öğüt veril)diğiiçin mi(?)	(size öğüt veril)diği için mi(?)	yazım
+tr	36:19:5	ذُكِّرۡتُمۚ	size öğüt veril(diğiiçin mi?)	size öğüt veril(diği için mi?)	yazım
+tr	36:32:1	وَإِن	ancak	ve	anlam yanlış
+tr	36:32:3	لَّمَّا	zaman	mutlaka	anlam yanlış
+tr	36:32:4	جَمِیعࣱ	toplandığı	toplanıp	anlam yanlış
+tr	36:39:7	ٱلۡقَدِیمِ	eski kuru'	eski kuru	yazım
+tr	36:64:1	ٱصۡلَوۡهَا	oraya girin;	oraya girin	yazım
+tr	36:69:8	هُوَ	O	o	büyük harf yanlış
+tr	37:35:10	یَسۡتَكۡبِرُونَ	büyüklük tasıyor(lar)	büyüklük taslıyor(lar)	yazım
+tr	37:102:2	بَلَغَ	(çocuk) erişince;	(çocuk) erişince	yazım
+tr	37:163:3	هُوَ	O	o	büyük harf yanlış
+tr	38:1:4	ٱلذِّكۡرِ	şan şeref'	şan şeref	yazım
+tr	38:6:4	أَنِ	şöyle:	şöyle	yazım
+tr	38:27:12	فَوَیۡلࣱ	vay hallerine;	vay hallerine	yazım
+tr	38:41:7	أَنِّی	bana	gerçekten ben	karşılık kaymış ya da zamir yanlış
+tr	38:41:8	مَسَّنِیَ	dokundurdu	bana dokundurdu	karşılık kaymış ya da zamir yanlış
+tr	38:67:2	هُوَ	O	o	büyük harf yanlış
+tr	38:87:2	هُوَ	O (Kur'an)	o (Kur'an)	büyük harf yanlış
+tr	39:7:27	تَعۡمَلُونَۚ	yapıyorlar	yapıyor	kişi, sayı ya da zamir yanlış
+tr	39:9:14	هَلۡ	(eşit)midir(?)	(eşit) midir(?)	yazım
+tr	39:13:7	عَذَابَ	azabından;	azabından	yazım
+tr	39:61:1	وَیُنَجِّی	ve kurtarır;	ve kurtarır	yazım
+tr	39:74:4	ٱلَّذِی	o ki;	o ki	yazım
+tr	40:4:12	فِی	(şehirle)de	(şehirler)de	yazım
+tr	40:4:13	ٱلۡبِلَـٰدِ	şehirle(de)	şehirler(de)	yazım
+tr	40:6:8	أَنَّهُمۡ	onlar ki;	onlar ki	yazım
+tr	40:11:5	وَأَحۡیَیۡتَنَا	ve dirilttin	ve bizi dirilttin	kişi, sayı ya da zamir yanlış
+tr	40:19:2	خَاۤىِٕنَةَ	hain(bakışlar)ını	hain (bakışlar)ını	yazım
+tr	40:33:8	مِنۡ	hiç;	hiç	yazım
+tr	40:50:2	أَوَلَمۡ	değil(miydi?)	değil (miydi?)	yazım
+tr	40:73:7	تُشۡرِكُونَ	ortak koşuyor(lar)	ortak koşuyor	kişi, sayı ya da zamir yanlış
+tr	40:82:22	عَنۡهُم	kendilerine;	kendilerine	yazım
+tr	41:46:4	فَلِنَفۡسِهِۦۖ	yararı kendisinedir;	yararı kendisinedir	yazım
+tr	42:11:13	فِیهِۚ	bu(düzen içi)nde	bu (düzen içi)nde	yazım
+tr	42:16:9	لَهُۥ	onu	O'na	karşılık kaymış ya da zamir yanlış
+tr	42:32:3	ٱلۡجَوَارِ	akıp giden(gemi)ler	akıp giden (gemi)ler	yazım
+tr	42:34:3	بِمَا	yüzünden;	yüzünden	yazım
+tr	43:4:1	وَإِنَّهُۥ	gerçekten O	gerçekten o	büyük harf yanlış
+tr	43:32:20	سُخۡرِیࣰّاۗ	hizmetçi çalışan'	hizmetçi çalışan	yazım
+tr	43:40:4	أَوۡ	yahut;	yahut	yazım
+tr	43:44:1	وَإِنَّهُۥ	şüphesiz O (Kur'an)	şüphesiz o (Kur'an)	büyük harf yanlış
+tr	43:59:2	هُوَ	O	o	büyük harf yanlış
+tr	43:61:1	وَإِنَّهُۥ	ve şüphesiz O	ve şüphesiz o	büyük harf yanlış
+tr	43:72:7	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	45:20:2	بَصَـٰۤىِٕرُ	kanıtlar(sunmakta)dır	kanıtlar (sunmakta)dır	yazım
+tr	45:28:14	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	45:29:11	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	46:22:2	أَجِئۡتَنَا	sen geldin mi?	bize mi geldin?	kişi, sayı ya da zamir yanlış
+tr	46:31:6	بِهِۦ	O'na	ona	büyük harf yanlış
+tr	46:34:18	تَكۡفُرُونَ	inkar ediyor(lar)	inkar ediyor	kişi, sayı ya da zamir yanlış
+tr	47:12:9	تَجۡرِی	akan;	akan	yazım
+tr	47:15:44	أَمۡعَاۤءَهُمۡ	barsaklarını	bağırsaklarını	yazım
+tr	48:9:5	وَتُوَقِّرُوهُۚ	Ona saygı gösteresiniz	O'na saygı gösteresiniz	karşılık kaymış ya da zamir yanlış
+tr	48:17:16	وَرَسُولَهُۥ	ve Elçisine;	ve Elçisine	yazım
+tr	48:29:12	رُكَّعࣰا	rüku' ederek	rüku ederek	yazım
+tr	50:8:1	تَبۡصِرَةࣰ	basirettir;	basirettir	yazım
+tr	51:1:1	وَٱلذَّ ٰ⁠رِیَـٰتِ	kaldıran(rüzgar)lara andolsun	kaldıran (rüzgar)lara andolsun	yazım
+tr	51:14:7	تَسۡتَعۡجِلُونَ	acele istiyor(lar)	acele istiyor	kişi, sayı ya da zamir yanlış
+tr	51:23:4	إِنَّهُۥ	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	52:9:2	تَمُورُ	çalkanır;	çalkanır	yazım
+tr	52:16:12	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	52:19:6	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	53:3:2	یَنطِقُ	O konuşmaz	o konuşmaz	büyük harf yanlış
+tr	53:4:2	هُوَ	O	o	büyük harf yanlış
+tr	54:8:8	عَسِرࣱ	çetin;	çetin	yazım
+tr	56:3:1	خَافِضَةࣱ	o alçaltıcıdır;	o alçaltıcıdır	yazım
+tr	56:35:2	أَنشَأۡنَـٰهُنَّ	kadınları inşa' etmişizdir	kadınları inşa etmişizdir	yazım
+tr	56:35:3	إِنشَاۤءࣰ	(yeni bir) inşa' ile	(yeni bir) inşa ile	yazım
+tr	56:77:1	إِنَّهُۥ	elbette O	elbette o	büyük harf yanlış
+tr	56:89:1	فَرَوۡحࣱ	(O'na) rahatlık (vardır)	(ona) rahatlık (vardır)	büyük harf yanlış
+tr	57:16:11	نَزَلَ	inananlar	inen	anlam yanlış
+tr	57:17:11	ٱلۡـَٔایَـٰتِ	ayetleri;	ayetleri	yazım
+tr	58:21:1	كَتَبَ	yazmıştır;	yazmıştır	yazım
+tr	60:8:12	مِّن	(yurtlarınız)dan(;)	(yurtlarınız)dan	yazım
+tr	60:8:13	دِیَـٰرِكُمۡ	yurtlarınız(dan);	yurtlarınız(dan)	yazım
+tr	60:11:20	بِهِۦ	ona	O'na	karşılık kaymış ya da zamir yanlış
+tr	61:11:15	تَعۡلَمُونَ	biliyor(lar)	biliyor	kişi, sayı ya da zamir yanlış
+tr	61:14:21	ٱللَّهِۖ	Allah(yolun)un	Allah (yolun)un	yazım
+tr	62:8:18	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	63:1:12	لَرَسُولُهُۥ	onun elçisisin	O'nun elçisisin	karşılık kaymış ya da zamir yanlış
+tr	63:8:14	وَلَـٰكِنَّ	fakat;	fakat	yazım
+tr	66:2:2	فَرَضَ	meşru' kılmıştır	meşru kılmıştır	yazım
+tr	66:6:13	غِلَاظࣱ	gayet katı;	gayet katı	yazım
+tr	66:7:11	تَعۡمَلُونَ	yapıyor(lar)	yapıyor	kişi, sayı ya da zamir yanlış
+tr	66:8:31	بَیۡنَ	önleriden	önlerinden	yazım
+tr	66:8:32	أَیۡدِیهِمۡ	önleriden	önlerinden	yazım
+tr	66:12:4	ٱلَّتِیۤ	O	o	büyük harf yanlış
+tr	67:3:12	تَفَـٰوُتࣲۖ	aykırılık uygunsuzluk'	aykırılık uygunsuzluk	yazım
+tr	67:17:8	عَلَیۡكُمۡ	üzerine	üzerinize	kişi, sayı ya da zamir yanlış
+tr	67:20:8	مِّن	(Rahman'nın dışı)nda	(Rahman'ın dışı)nda	yazım
+tr	67:20:9	دُونِ	(Rahman'nın) dışı(nda)	(Rahman'ın) dışı(nda)	yazım
+tr	67:20:10	ٱلرَّحۡمَـٰنِۚ	Rahman'nın (dışında)	Rahman'ın (dışında)	yazım
+tr	67:27:13	تَدَّعُونَ	çağırıyor(lar)	çağırıyor	kişi, sayı ya da zamir yanlış
+tr	67:29:10	هُوَ	O	o	büyük harf yanlış
+tr	68:26:5	لَضَاۤلُّونَ	biz (yolu) şaşırdık	(yolu) şaşırdık	kişi, sayı ya da zamir yanlış
+tr	68:42:2	یُكۡشَفُ	açılacağı sıvanacağı'	açılacağı sıvanacağı	yazım
+tr	68:50:1	فَٱجۡتَبَـٰهُ	onun duasını kabul etti	onu seçti	anlam yanlış
+tr	68:51:11	إِنَّهُۥ	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	69:41:2	هُوَ	O	o	büyük harf yanlış
+tr	69:48:1	وَإِنَّهُۥ	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	69:51:1	وَإِنَّهُۥ	ve şüphesiz O	ve şüphesiz o	büyük harf yanlış
+tr	70:15:2	إِنَّهَا	şüphesiz O	şüphesiz o	büyük harf yanlış
+tr	71:7:2	كُلَّمَا	her nezaman	her ne zaman	yazım
+tr	71:16:5	وَجَعَلَ	ve yaptı;	ve yaptı	yazım
+tr	71:23:11	یَغُوثَ	ve Yeğus'u	Yeğus'u	yazım
+tr	73:20:52	مِنۡهُۚ	O'ndan	ondan	büyük harf yanlış
+tr	74:31:13	كَفَرُوا۟	inkar edenler;	inkar edenler	yazım
+tr	74:55:3	ذَكَرَهُۥ	onu düşünür öğüt alır'	onu düşünür öğüt alır	yazım
+tr	75:6:2	أَیَّانَ	nerede?	ne zaman?	anlam yanlış
+tr	76:20:3	ثَمَّ	sonra	orada	anlam yanlış
+tr	77:38:3	ٱلۡفَصۡلِۖ	hüküm;	hüküm	yazım
+tr	77:48:4	ٱرۡكَعُوا۟	rüku' edin	rüku edin	yazım
+tr	77:48:5	لَا	(rüku' et)mez(ler)	(rüku et)mez(ler)	yazım
+tr	77:48:6	یَرۡكَعُونَ	rüku' et(mez)ler	rüku et(mez)ler	yazım
+tr	79:13:2	هِیَ	O	o	büyük harf yanlış
+tr	81:24:2	هُوَ	O	o	büyük harf yanlış
+tr	81:25:2	هُوَ	O	o	büyük harf yanlış
+tr	81:27:2	هُوَ	O	o	büyük harf yanlış
+tr	82:8:1	فِیۤ	(hangi; suret)te	(hangi suret)te	yazım
+tr	82:8:2	أَیِّ	hangi; (surette)	hangi (surette)	yazım
+tr	82:8:3	صُورَةࣲ	(hangi;) suret(te)	(hangi) suret(te)	yazım
+tr	82:8:6	رَكَّبَكَ	( o şekilde) seni terkib etti	(o şekilde) seni terkib etti	yazım
+tr	83:17:7	تُكَذِّبُونَ	yalanlıyor(lar)	yalanlıyor	kişi, sayı ya da zamir yanlış
+tr	84:15:5	بِهِۦ	O'nu	onu	büyük harf yanlış
+tr	86:13:1	إِنَّهُۥ	elbette O	elbette o	büyük harf yanlış
+tr	86:14:2	هُوَ	O	o	büyük harf yanlış
+tr	89:8:4	مِثۡلُهَا	onun eşi;	onun eşi	yazım
+tr	95:2:2	سِینِینَ	sina	Sina	yazım
+tr	98:3:3	قَیِّمَةࣱ	doğru değerli'	doğru değerli	yazım
+tr	106:1:2	قُرَیۡشٍ	Kureyşi	Kureyş'i	yazım
+tr	114:6:3	وَٱلنَّاسِ	ve insanlar(dan);	ve insanlar(dan)	yazım
+en	2:104:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:153:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:172:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:178:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:183:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:208:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:254:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:264:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:267:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:278:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	2:282:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	3:100:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	3:102:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	3:118:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	3:130:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	3:149:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	3:156:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	3:200:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:19:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:29:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:43:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:59:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:71:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:91:8	كُلَّ	Everytime	Every time	yazım
+en	4:94:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:135:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:136:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	4:144:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:1:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:2:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:6:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:6:40	فَتَیَمَّمُوا۟	then do tayyammum	then do tayammum	yazım
+en	5:8:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:11:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:16:11	ٱلظُّلُمَـٰتِ	the darknessess	the darknesses	yazım
+en	5:35:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:51:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:54:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:57:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:87:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:90:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:94:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:95:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:101:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:105:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	5:106:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	6:140:11	رَزَقَهُمُ	(bas been) provided (to) them	(has been) provided (to) them	yazım
+en	8:15:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	8:20:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	8:24:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	8:27:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	8:29:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	8:45:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	9:23:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	9:28:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	9:34:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	9:38:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	9:119:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	9:123:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	18:22:3	رَّابِعُهُمۡ	the forth of them	the fourth of them	yazım
+en	18:22:13	وَثَامِنُهُمۡ	and the eight of them	and the eighth of them	yazım
+en	18:32:4	رَّجُلَیۡنِ	of two men:	of two men	yazım
+en	22:77:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	24:21:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	24:27:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	24:58:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	33:9:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	33:41:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	33:49:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	33:53:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	33:69:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	33:70:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	34:15:6	ءَایَةࣱۖ	a sign:	a sign	yazım
+en	47:7:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	47:33:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	49:1:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	49:2:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	49:6:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	49:11:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	49:12:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	57:28:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	58:9:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	58:11:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	58:12:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	59:18:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	60:1:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	60:10:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	60:13:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	61:2:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	61:10:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	61:14:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	62:9:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	63:9:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	64:14:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	66:6:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	66:8:2	ٱلَّذِینَ	those who(believe)	those who (believe)	yazım
+en	70:28:3	رَبِّهِمۡ	(of) your Lord	(of) their Lord	kişi, sayı ya da zamir yanlış

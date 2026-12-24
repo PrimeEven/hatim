@@ -212,10 +212,11 @@ function meal(x,y){
   if(g)oz(g===1?'Diyanet Vakfı meali':g[1]-g[0]>1?`${g[0]}-${g[1]}. ayetlerin ortak meali`:`${g[0]}. ve ${g[1]}. ayetin ortak meali`);
   const p=sm('p');p.textContent=x[O.meal+2];d.append(p);return d}
 const load=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u);return r};
+const EKUTU='hatim-en-3',enAdres=j=>`e/${j}.json?${EKUTU}`; // sürüm adreste durur, yoksa eski servis çalışanı eski metni verir
 const text=j=>store['t'+j]??=load(`k/${j}.json`).then(r=>r.json()).catch(e=>{delete store['t'+j];throw e});
 const sound=g=>store['s'+g]??=load(`s/${g}.ogg`).then(r=>r.arrayBuffer()).catch(e=>{delete store['s'+g];throw e});
 // İngilizcede okunuş, anlam ve mealler e/ içinden gelir
-const eng=j=>store['e'+j]??=Promise.all([text(j),load(`e/${j}.json`).then(r=>r.json())]).then(([a,b])=>a.map((x,k)=>[x[0],...b[k],x[6],x[7]])).catch(e=>{delete store['e'+j];throw e});
+const eng=j=>store['e'+j]??=Promise.all([text(j),load(enAdres(j)).then(r=>r.json())]).then(([a,b])=>a.map((x,k)=>[x[0],...b[k],x[6],x[7]])).catch(e=>{delete store['e'+j];throw e});
 async function verse(i){const j=find(M.juz,i);return(await(O.dil==='en'?eng:text)(j))[i-M.juz[j]]}
 function parts(x,len){ // bölümler: ses aralığı, kelimeler ve kelime zamanları
   const c=O.cut?x[7]:[],n=x[0].length;
@@ -427,7 +428,7 @@ function lang(){
   icon(wantPlay);if(O.dil==='en')keep();
 }
 async function keep(){ // İngilizce metinler ilk seçimde telefona alınır, internetsiz de açılır
-  try{const c=await caches.open('hatim-en-2');for(let j=0;j<30;j++){const u=new URL(`e/${j}.json`,location.href).href;if(!await c.match(u))await c.put(u,await load(u))}}catch(e){console.warn(e)}
+  try{const c=await caches.open(EKUTU);for(let j=0;j<30;j++){const u=new URL(enAdres(j),location.href).href;if(!await c.match(u))await c.put(u,await load(u))}}catch(e){console.warn(e)}
 }
 $('dg').onclick=()=>{O.dil=tx('en','tr');put('hatim-ayar',O);lang();const d=$('days').value,b=$('back').hidden;plan(edit);$('days').value=d;$('back').hidden=b;calc()};
 // ---- olaylar
