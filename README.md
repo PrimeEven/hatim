@@ -1,6 +1,6 @@
 # Hatim
 
-Kur'an-ı Kerim'i seçtiğin sürede baştan sona okuman için günlük ayet planı. Her ayeti Arapçası, Türkçe okunuşu, meali ve sesiyle gösterir. Okunan kelimeyi işaretler, istersen ayeti kelime kelime çalıştırır.
+Kur'an-ı Kerim'i seçtiğin sürede baştan sona okuman için günlük ayet planı. Her ayeti Arapçası, Türkçe okunuşu, meali ve sesiyle gösterir. Okunan kelimeyi işaretler, istersen ayeti kelime kelime çalıştırır. Bir sayfada 1 ile 10 arası ayet gösterir.
 
 İlerleme yalnızca kullanılan telefonda saklanır.
 
